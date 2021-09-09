@@ -11,7 +11,7 @@ and divided into 3 different categories:
 
 The data is extracted using Python code. First, we obtain a list of paragraphs from the articles by using the respective URL.
 `# url definition
-url = "https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/"`
+url = "https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/"
 
 # Request
 r1 = requests.get(url)
