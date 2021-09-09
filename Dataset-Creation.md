@@ -13,7 +13,7 @@ The data is extracted using Python code. First, we obtain a list of paragraphs f
 `# url definition
 url = "https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/"`
 
-`# Request
+# Request
 r1 = requests.get(url)
 r1.status_code
 
