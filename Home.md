@@ -12,7 +12,7 @@ The Project involves:
 ## 1. Dataset Creation
 
 The data for the dataset creation is taken from three different articles
-* [Autopilot Review]([https://www.autopilotreview.com/cars-with-autopilot-self-driving/](https://www.autopilotreview.com/cars-with-autopilot-self-driving/))
+* [Autopilot Review](https://www.autopilotreview.com/cars-with-autopilot-self-driving/](https://www.autopilotreview.com/cars-with-autopilot-self-driving)
 * [Bill Resource](https://custom.statenet.com/public/resources.cgi?id=ID:bill:AZ2021000H2813&ciq=ncsl&client_md=ff297d936da74fc6a9f23123c27b51e3&mode=current_text)
 * [CBInsights](https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/)
 and divided into 3 different categories: 
