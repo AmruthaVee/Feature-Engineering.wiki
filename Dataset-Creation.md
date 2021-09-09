@@ -70,12 +70,12 @@ a dataset with the title and the link (df_show_info)
 `# df_features
 df_features = pd.DataFrame(
      {'Article Content': news_contents 
-    })
+    })`
 
-# df_show_info
-df_show_info = pd.DataFrame(
-    {'Article Title': list_titles,
-     'Article Link': list_links})`
+`# df_show_info`
+`df_show_info = pd.DataFrame(`
+    `{'Article Title': list_titles,`
+     `'Article Link': list_links})`
 
 `df_features`
 
