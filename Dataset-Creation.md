@@ -11,21 +11,21 @@ and divided into 3 different categories:
 
 The data is extracted using Python code. First, we obtain a list of paragraphs from the articles by using the respective URL.
 `# url definition
-url = "https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/"
+url = "https://www.cbinsights.com/research/autonomous-driverless-vehicles-corporations-list/"`
 
-# Request
-r1 = requests.get(url)
-r1.status_code
+`# Request`
+`r1 = requests.get(url)`
+`r1.status_code`
 
-# We'll save in coverpage the Article content
-coverpage = r1.content
+`# We'll save in coverpage the Article content`
+`coverpage = r1.content`
 
-# Soup creation
-soup1 = BeautifulSoup(coverpage, 'html5lib')
+`# Soup creation`
+`soup1 = BeautifulSoup(coverpage, 'html5lib')`
 
-# News identification
-coverpage_news = soup1.find_all('h2', class_='linkro-darkred')
-len(coverpage_news)`
+`# News identification`
+`coverpage_news = soup1.find_all('h2', class_='linkro-darkred')`
+`len(coverpage_news)`
 
 Now let's extract the text from the articles:
 
