@@ -5,6 +5,6 @@ This can be seen as a text classification problem. Text Classification is one of
 
 The Project involves:
 1. [Dataset Creation](https://github.com/AmruthaVee/Feature-Engineering/wiki/Dataset-Creation)
-2. Exploratory Data Analysis
-3. Feature Engineering
+2. [Exploratory Data Analysis](https://github.com/AmruthaVee/Feature-Engineering/wiki/Exploratory-Data-Analysis)
+3. [Feature Engineering](https://github.com/AmruthaVee/Feature-Engineering/wiki/Feature-Engineering)
 4. Model Training.
