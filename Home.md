@@ -4,7 +4,7 @@ This project focuses on the construction of a machine learning project, which in
 This can be seen as a text classification problem. Text Classification is one of the widely used Natural Language Processing applications. Text classification is the process of categorizing the text into a group of words. By using NLP, text classification can automatically analyze text and then assign a set of predefined tags or categories based on its context.
 
 The Project involves:
-1. Dataset Creation
+1. [Dataset Creation](https://github.com/AmruthaVee/Feature-Engineering/wiki/Dataset-Creation)
 2. Exploratory Data Analysis
 3. Feature Engineering
 4. Model Training.
